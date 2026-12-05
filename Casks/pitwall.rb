@@ -1,7 +1,7 @@
 # Filled in and pushed to the tap by `make cask`.
 cask "pitwall" do
-  version "0.3.14"
-  sha256 "c1b9dd81a721d12bfce986f46f4071e9f2f979068c40bcf5737807a756f53e98"
+  version "0.4.0"
+  sha256 "cfba0e082da170e5d41ac187af51916ca29c01243df730d4737a75d2bb47767e"
 
   url "https://github.com/jason-shen/pitwall/releases/download/v#{version}/Pitwall-#{version}-macos.zip"
   name "Pitwall"
